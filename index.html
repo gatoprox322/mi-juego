@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SURVIVOR WORLD</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- MENÚ -->
+  <div id="menu">
+    <div id="fondoMenu"></div>
+
+    <div id="menuContenido">
+      <h1 id="menuTitle">SURVIVOR WORLD</h1>
+      <button class="menuBtn" id="startButton">🎮 Jugar</button>
+    </div>
+  </div>
+
+  <!-- JUEGO -->
+  <!-- ✅ AQUÍ ESTÁ BIEN EL CANVAS, NO LO MUEVAS -->
+  <div id="gameContainer" style="display:none;">
+    <canvas id="gameCanvas"></canvas>
+  </div>
+
+  <!-- ✅ EL SCRIPT SIEMPRE VA JUSTO ANTES DE CERRAR BODY -->
+  <script src="juego.js"></script>
+
+</body>
+</html>
